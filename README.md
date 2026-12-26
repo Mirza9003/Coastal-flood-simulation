@@ -12,6 +12,30 @@
 
 <p align="center"><em>Ensemble susceptibility, building-level exposure, shelter deficit and centimetre-scale 3D flood simulation for six coastal districts: Khulna · Bagerhat · Barisal · Patuakhali · Noakhali · Feni</em></p>
 
+<p align="center"><img src="assets/steps.svg" alt="1 Explore map, 2 Configure scenario, 3 Run 3D simulation, 4 View results" width="100%"></p>
+
+## Explore the coastal flood map
+
+Open the live Earth Engine app, or use the built-in coastal demo. Susceptibility is a relative EB5 ensemble score at 30 m — it cannot predict flood depth, timing or event probability.
+
+> **Note:** This repository visualizes precomputed research outputs. Building-level exposure places village census population on 1.91 million building footprints, proportional to footprint area. Full methodology is described in the accompanying manuscript.
+
+<table>
+<tr>
+<td width="50%"><a href="https://ee-phdstudentuiowa.projects.earthengine.app/view/coastalfloodsimu"><img src="assets/card_gee.svg" alt="Earth Engine app" width="100%"></a></td>
+<td width="50%"><a href="https://mirza9003.github.io/Coastal-flood-simulation/slider.html"><img src="assets/card_3d.svg" alt="3D centimetre simulation" width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://mirza9003.github.io/Coastal-flood-simulation/"><img src="assets/card_scenario.svg" alt="Water-level scenarios" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/Mirza9003/Coastal-flood-simulation"><img src="assets/card_github.svg" alt="GitHub repository" width="100%"></a></td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://ee-phdstudentuiowa.projects.earthengine.app/view/coastalfloodsimu"><img src="assets/Fig16_EE_app_screenshot.svg" alt="Earth Engine app screenshot" width="100%"></a>
+</p>
+<p align="center"><sub><strong>Live Earth Engine app.</strong> CFEPI priority index, cyclone shelters and centimetre water-level scenario slider.</sub></p>
+
 ---
 
 ## 3D flood simulation: water rising 0 to 300 cm
