@@ -1,20 +1,26 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Coastal Bangladesh Flood Simulation" width="100%">
+  <img src="assets/banner.svg" alt="Ensemble-based Coastal Flood Simulation and Exposure" width="100%">
 </p>
 
-<h1 align="center">Coastal Bangladesh Flood Susceptibility, Exposure and 3D Inundation Scenarios</h1>
-<p align="center"><em>Ensemble susceptibility, building-level exposure, shelter deficit and centimetre-scale 3D scenarios for six coastal districts</em></p>
+<h1 align="center">Ensemble-based Coastal Flood Simulation &amp; Exposure</h1>
+<p align="center"><em>Ensemble susceptibility, building-level exposure, shelter deficit and centimetre-scale 3D flood simulation for six coastal districts</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/districts-6-FFCD00?labelColor=000000" alt="6 districts">
-  <img src="https://img.shields.io/badge/villages-6%2C908-FFCD00?labelColor=000000" alt="6,908 villages">
-  <img src="https://img.shields.io/badge/buildings-1.91%20million-FFCD00?labelColor=000000" alt="1.91 million buildings">
-  <img src="https://img.shields.io/badge/EB5%20AUROC-0.976-FFCD00?labelColor=000000" alt="EB5 AUROC 0.976">
-  <img src="https://img.shields.io/badge/scenario-0%E2%80%93300%20cm-FFCD00?labelColor=000000" alt="0-300 cm scenario">
+  <a href="https://mirza9003.github.io/Coastal-flood-simulation/"><img src="https://img.shields.io/badge/LIVE_WEB_APP-Open-C9A227?style=for-the-badge&labelColor=111111" alt="Live web app"></a>
+  <a href="https://ee-phdstudentuiowa.projects.earthengine.app/view/coastalfloodsimu"><img src="https://img.shields.io/badge/EARTH_ENGINE_APP-Open-C9A227?style=for-the-badge&labelColor=111111" alt="Earth Engine app"></a>
+  <a href="https://mirza9003.github.io/Coastal-flood-simulation/slider.html"><img src="https://img.shields.io/badge/3D_SIMULATION-0--300_cm-C9A227?style=for-the-badge&labelColor=111111" alt="3D simulation"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/districts-6-C9A227?labelColor=111111" alt="6 districts">
+  <img src="https://img.shields.io/badge/villages-6%2C908-C9A227?labelColor=111111" alt="6,908 villages">
+  <img src="https://img.shields.io/badge/buildings-1.91%20million-C9A227?labelColor=111111" alt="1.91 million buildings">
+  <img src="https://img.shields.io/badge/EB5%20AUROC-0.976-C9A227?labelColor=111111" alt="EB5 AUROC 0.976">
+  <img src="https://img.shields.io/badge/exposed-2.67%20million-C9A227?labelColor=111111" alt="2.67 million exposed">
 </p>
 
 <p align="center"><strong>Mirza Md Tasnim Mukarram</strong></p>
-<p align="center"><sub>University of Iowa, Iowa City, IA, USA</sub></p>
+<p align="center"><sub>IIHR—Hydroscience and Engineering | Civil and Environmental Engineering, University of Iowa</sub></p>
 
 ---
 
@@ -23,15 +29,21 @@
 <p align="center">
   <img src="assets/animated_flood.svg" alt="3D animated flood inundation, Mathabhanga village, water rising 0 to 300 cm" width="100%">
 </p>
-<p align="center"><sub><strong>3D scene, animated.</strong> Mathabhanga village (Batiaghata, Khulna): satellite-draped 3D terrain, 766 buildings and census population allocated to buildings, as water rises from 0 to 300 cm. Buildings below the water level turn red. The teal shelter is a proposed dummy shelter and is not counted.</sub></p>
+<p align="center"><sub><strong>3D scene, animated.</strong> Mathabhanga village (Batiaghata, Khulna): satellite-draped 3D terrain, 766 buildings and census population allocated to buildings, as water rises from 0 to 300 cm. Buildings below the water level turn red.</sub></p>
 
 <p align="center">
   <img src="assets/Fig15_3D_cm_scenario.svg" alt="3D centimetre scenario at 50, 100 and 200 cm, Mathabhanga village" width="100%">
 </p>
 <p align="center"><sub><strong>3D scene at 50, 100 and 200 cm.</strong> 50 cm: 25 of 766 buildings, population 133. 100 cm: 689 buildings, population 3,343. 200 cm: all 766 buildings, population 3,776.</sub></p>
 
-<p align="center"><strong><a href="https://mirza9003.github.io/Coastal-flood-simulation/">Open the live web app: Ensemble-based Coastal Flood Simulation &amp; Exposure</a></strong></p>
-<p align="center"><sub>Iowa black/gold web app with four steps: explore the Earth Engine map, configure the centimetre water-level scenario, run the embedded 3D simulation (0–300 cm, also at <a href="slider.html">slider.html</a>, self-contained and offline), and view results. GitHub Pages: Settings → Pages → Deploy from branch → <code>main</code> / root.</sub></p>
+<p align="center"><strong><a href="https://mirza9003.github.io/Coastal-flood-simulation/">Open the live web app</a></strong> &nbsp;·&nbsp; <strong><a href="https://mirza9003.github.io/Coastal-flood-simulation/slider.html">Run the 3D simulation</a></strong> &nbsp;·&nbsp; <strong><a href="https://ee-phdstudentuiowa.projects.earthengine.app/view/coastalfloodsimu">Open the Earth Engine app</a></strong></p>
+
+## Live Earth Engine app
+
+<p align="center">
+  <img src="assets/Fig16_EE_app_screenshot.svg" alt="Earth Engine app: CFEPI priority index map with cyclone shelters and water-level scenario slider" width="100%">
+</p>
+<p align="center"><sub><strong>Earth Engine app.</strong> CFEPI priority index across the six coastal districts, cyclone shelters as small gold dots, and the centimetre water-level scenario slider (130 cm shown). Nine map layers, district zoom, village click inspection, and road and shelter toggles. Susceptibility is a relative score, not flood depth or probability.</sub></p>
 
 ## Animated flood map: water rising 0 to 3 m
 
@@ -47,20 +59,9 @@
 | 2 m | 7.81 million | 7.62 ± 0.49 million |
 | 3 m | 9.97 million | 9.98 ± 0.46 million |
 
-
-
-## Live Earth Engine app: Ensemble-based Coastal Flood Simulation & Exposure
-
-<p align="center"><strong><a href="https://ee-phdstudentuiowa.projects.earthengine.app/view/coastalfloodsimu">Open the live Google Earth Engine app</a></strong></p>
-
-<p align="center">
-  <img src="assets/Fig16_EE_app_screenshot.svg" alt="Earth Engine app screenshot: CFEPI priority index map with cyclone shelters and water-level scenario slider" width="100%">
-</p>
-<p align="center"><sub><strong>App screenshot.</strong> CFEPI priority index across the six coastal districts, with cyclone shelters shown as small gold dots and the centimetre water-level scenario slider in the sidebar (130 cm shown). The app provides nine map layers (EB5 susceptibility, building-level exposed population, age 65+, households, population share, CFEPI, triple hotspot and shelter capacity), district zoom, village click inspection, road and shelter toggles, and the 0-300 cm scenario slider with Monte Carlo uncertainty. Susceptibility is a relative score, not flood depth or probability; scenario counts are bathtub screening bounds.</sub></p>
-
 ## Overview
 
-This repository presents a coastal flood study for six districts of Bangladesh — **Khulna, Bagerhat, Barisal, Patuakhali, Noakhali and Feni** — that moves in sequence from susceptibility mapping to decision-ready exposure and scenario simulation:
+This repository presents a coastal flood study for six coastal districts — **Khulna, Bagerhat, Barisal, Patuakhali, Noakhali and Feni** — that moves in sequence from susceptibility mapping to decision-ready exposure and scenario simulation:
 
 1. **Susceptibility** — five base learners (XGBoost, LightGBM, Random Forest, ANN, CatBoost) combined as ensembles **EB1–EB5**; the final map is **EB5**, the AUROC-weighted mean.
 2. **Exposure** — village census population disaggregated to **1.91 million building footprints**, so exposed people are counted where buildings actually stand, not spread uniformly over village polygons.
