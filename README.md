@@ -18,10 +18,20 @@
 
 ---
 
+## 3D flood simulation: water rising 0 to 300 cm
+
 <p align="center">
-  <img src="assets/animated_flood.svg" alt="Animated flood inundation, Mathabhanga village, water rising 0 to 300 cm" width="100%">
+  <img src="assets/animated_flood.svg" alt="3D animated flood inundation, Mathabhanga village, water rising 0 to 300 cm" width="100%">
 </p>
-<p align="center"><sub>Mathabhanga village (Batiaghata, Khulna): satellite-draped 3D terrain, 766 buildings and census population allocated to buildings, as water rises from 0 to 300 cm. Buildings below the water level turn red. The teal shelter is a proposed dummy shelter and is not counted.</sub></p>
+<p align="center"><sub><strong>3D scene, animated.</strong> Mathabhanga village (Batiaghata, Khulna): satellite-draped 3D terrain, 766 buildings and census population allocated to buildings, as water rises from 0 to 300 cm. Buildings below the water level turn red. The teal shelter is a proposed dummy shelter and is not counted.</sub></p>
+
+<p align="center">
+  <img src="assets/Fig15_3D_cm_scenario.svg" alt="3D centimetre scenario at 50, 100 and 200 cm, Mathabhanga village" width="100%">
+</p>
+<p align="center"><sub><strong>3D scene at 50, 100 and 200 cm.</strong> 50 cm: 25 of 766 buildings, population 133. 100 cm: 689 buildings, population 3,343. 200 cm: all 766 buildings, population 3,776.</sub></p>
+
+<p align="center"><strong><a href="index.html">Open the live 3D centimetre slider (0–300 cm)</a></strong></p>
+<p align="center"><sub>Self-contained and works offline. Drag the slider in 10 cm steps, or use the 50 / 100 / 200 cm buttons and Play. With GitHub Pages enabled (Settings → Pages → Deploy from branch → <code>main</code> / root), this opens as a live web page.</sub></p>
 
 ## Animated flood map: water rising 0 to 3 m
 
@@ -38,17 +48,6 @@
 | 3 m | 9.97 million | 9.98 ± 0.46 million |
 
 
-## Live 3D centimetre slider
-
-Open [`index.html`](index.html) in a browser, or enable **GitHub Pages** for this repository (Settings → Pages → Deploy from branch → `main` / root). The slider is self-contained and works offline: drag from **0 to 300 cm** in 10 cm steps, or use the 50 / 100 / 200 cm buttons and Play.
-
-| Water level | Buildings below level | Population below level |
-|:--:|:--:|:--:|
-| 50 cm | 25 / 766 | 133 |
-| 100 cm | 689 / 766 | 3,343 |
-| 200 cm | 766 / 766 | 3,776 |
-
-Most ground in the village sits at 0.75–0.90 m above mean sea level, so the jump between 50 and 100 cm is large. That threshold behaviour is what the centimetre slider is designed to show.
 
 ## Overview
 
@@ -111,7 +110,9 @@ Counting population at building level matters: a uniform village-polygon assumpt
 | Path | Contents |
 |:--|:--|
 | `index.html` | 3D centimetre slider, 0–300 cm, self-contained and offline |
-| `assets/animated_flood.svg` | Animated inundation shown at the top of this page |
+| `assets/animated_flood.svg` | 3D animated inundation shown at the top of this page |
+| `assets/animated_flood_map.svg` | Animated flood map, water rising 0 to 3 m |
+| `assets/Fig15_3D_cm_scenario.svg` | 3D scene at 50, 100 and 200 cm |
 | `assets/Fig*.svg` | Key figures |
 | `tables/` | District exposure and scenario tables (CSV) |
 
