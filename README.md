@@ -1,26 +1,16 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Ensemble-based Coastal Flood Simulation and Exposure" width="100%">
-</p>
-
-<h1 align="center">Ensemble-based Coastal Flood Simulation &amp; Exposure</h1>
-<p align="center"><em>Ensemble susceptibility, building-level exposure, shelter deficit and centimetre-scale 3D flood simulation for six coastal districts</em></p>
-
-<p align="center">
-  <a href="https://mirza9003.github.io/Coastal-flood-simulation/"><img src="https://img.shields.io/badge/LIVE_WEB_APP-Open-C9A227?style=for-the-badge&labelColor=111111" alt="Live web app"></a>
-  <a href="https://ee-phdstudentuiowa.projects.earthengine.app/view/coastalfloodsimu"><img src="https://img.shields.io/badge/EARTH_ENGINE_APP-Open-C9A227?style=for-the-badge&labelColor=111111" alt="Earth Engine app"></a>
-  <a href="https://mirza9003.github.io/Coastal-flood-simulation/slider.html"><img src="https://img.shields.io/badge/3D_SIMULATION-0--300_cm-C9A227?style=for-the-badge&labelColor=111111" alt="3D simulation"></a>
+  <img src="assets/banner.svg" alt="Ensemble-based Coastal Flood Simulation and Exposure — University of Iowa" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/districts-6-C9A227?labelColor=111111" alt="6 districts">
-  <img src="https://img.shields.io/badge/villages-6%2C908-C9A227?labelColor=111111" alt="6,908 villages">
-  <img src="https://img.shields.io/badge/buildings-1.91%20million-C9A227?labelColor=111111" alt="1.91 million buildings">
-  <img src="https://img.shields.io/badge/EB5%20AUROC-0.976-C9A227?labelColor=111111" alt="EB5 AUROC 0.976">
-  <img src="https://img.shields.io/badge/exposed-2.67%20million-C9A227?labelColor=111111" alt="2.67 million exposed">
+  <a href="https://mirza9003.github.io/Coastal-flood-simulation/"><img src="https://img.shields.io/badge/LIVE_WEB_APP-Open-FFCD00?style=for-the-badge&labelColor=111111" alt="Live web app"></a>
+  <a href="https://ee-phdstudentuiowa.projects.earthengine.app/view/coastalfloodsimu"><img src="https://img.shields.io/badge/EARTH_ENGINE_APP-Open-FFCD00?style=for-the-badge&labelColor=111111" alt="Earth Engine app"></a>
+  <a href="https://mirza9003.github.io/Coastal-flood-simulation/slider.html"><img src="https://img.shields.io/badge/3D_SIMULATION-0--300_cm-FFCD00?style=for-the-badge&labelColor=111111" alt="3D simulation"></a>
 </p>
 
-<p align="center"><strong>Mirza Md Tasnim Mukarram</strong></p>
-<p align="center"><sub>IIHR—Hydroscience and Engineering | Civil and Environmental Engineering, University of Iowa</sub></p>
+<p align="center"><strong>Mirza Md Tasnim Mukarram</strong> &nbsp;·&nbsp; IIHR—Hydroscience and Engineering | Civil and Environmental Engineering, University of Iowa</p>
+
+<p align="center"><em>Ensemble susceptibility, building-level exposure, shelter deficit and centimetre-scale 3D flood simulation for six coastal districts: Khulna · Bagerhat · Barisal · Patuakhali · Noakhali · Feni</em></p>
 
 ---
 
