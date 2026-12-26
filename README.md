@@ -23,6 +23,21 @@
 </p>
 <p align="center"><sub>Mathabhanga village (Batiaghata, Khulna): satellite-draped 3D terrain, 766 buildings and census population allocated to buildings, as water rises from 0 to 300 cm. Buildings below the water level turn red. The teal shelter is a proposed dummy shelter and is not counted.</sub></p>
 
+## Animated flood map: water rising 0 to 3 m
+
+<p align="center">
+  <img src="assets/animated_flood_map.svg" alt="Animated map: inundation screening as water level rises from 0 to 3 m across six coastal districts" width="100%">
+</p>
+<p align="center"><sub>Scenario replay across Khulna, Bagerhat, Barisal, Patuakhali, Noakhali and Feni. Blue is land below the water level on DeltaDTM bare-earth terrain referenced to mean sea level; the counter is people in buildings below that level. Bathtub screening only: polders, embankments and hydrodynamics are not modelled.</sub></p>
+
+| Water level | People below level | Monte Carlo mean ± sd (σ = 0.5 m) |
+|:--:|:--:|:--:|
+| 0.5 m | 1.61 million | 2.19 ± 0.72 million |
+| 1 m | 4.60 million | 4.25 ± 0.81 million |
+| 2 m | 7.81 million | 7.62 ± 0.49 million |
+| 3 m | 9.97 million | 9.98 ± 0.46 million |
+
+
 ## Live 3D centimetre slider
 
 Open [`index.html`](index.html) in a browser, or enable **GitHub Pages** for this repository (Settings → Pages → Deploy from branch → `main` / root). The slider is self-contained and works offline: drag from **0 to 300 cm** in 10 cm steps, or use the 50 / 100 / 200 cm buttons and Play.
