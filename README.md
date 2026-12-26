@@ -30,8 +30,8 @@
 </p>
 <p align="center"><sub><strong>3D scene at 50, 100 and 200 cm.</strong> 50 cm: 25 of 766 buildings, population 133. 100 cm: 689 buildings, population 3,343. 200 cm: all 766 buildings, population 3,776.</sub></p>
 
-<p align="center"><strong><a href="index.html">Open the live 3D centimetre slider (0–300 cm)</a></strong></p>
-<p align="center"><sub>Self-contained and works offline. Drag the slider in 10 cm steps, or use the 50 / 100 / 200 cm buttons and Play. With GitHub Pages enabled (Settings → Pages → Deploy from branch → <code>main</code> / root), this opens as a live web page.</sub></p>
+<p align="center"><strong><a href="https://mirza9003.github.io/Coastal-flood-simulation/">Open the live web app: Ensemble-based Coastal Flood Simulation &amp; Exposure</a></strong></p>
+<p align="center"><sub>Iowa black/gold web app with four steps: explore the Earth Engine map, configure the centimetre water-level scenario, run the embedded 3D simulation (0–300 cm, also at <a href="slider.html">slider.html</a>, self-contained and offline), and view results. GitHub Pages: Settings → Pages → Deploy from branch → <code>main</code> / root.</sub></p>
 
 ## Animated flood map: water rising 0 to 3 m
 
@@ -118,7 +118,8 @@ Counting population at building level matters: a uniform village-polygon assumpt
 
 | Path | Contents |
 |:--|:--|
-| `index.html` | 3D centimetre slider, 0–300 cm, self-contained and offline |
+| `index.html` | Live web app (GitHub Pages): map explorer, scenario, embedded 3D simulation, results |
+| `slider.html` | 3D centimetre slider, 0–300 cm, self-contained and offline |
 | `assets/animated_flood.svg` | 3D animated inundation shown at the top of this page |
 | `assets/animated_flood_map.svg` | Animated flood map, water rising 0 to 3 m |
 | `assets/Fig15_3D_cm_scenario.svg` | 3D scene at 50, 100 and 200 cm |
