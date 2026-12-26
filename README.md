@@ -49,6 +49,15 @@
 
 
 
+## Live Earth Engine app: Ensemble-based Coastal Flood Simulation & Exposure
+
+<p align="center"><strong><a href="https://ee-phdstudentuiowa.projects.earthengine.app/view/coastalfloodsimu">Open the live Google Earth Engine app</a></strong></p>
+
+<p align="center">
+  <img src="assets/Fig16_EE_app_screenshot.svg" alt="Earth Engine app screenshot: CFEPI priority index map with cyclone shelters and water-level scenario slider" width="100%">
+</p>
+<p align="center"><sub><strong>App screenshot.</strong> CFEPI priority index across the six coastal districts, with cyclone shelters shown as small gold dots and the centimetre water-level scenario slider in the sidebar (130 cm shown). The app provides nine map layers (EB5 susceptibility, building-level exposed population, age 65+, households, population share, CFEPI, triple hotspot and shelter capacity), district zoom, village click inspection, road and shelter toggles, and the 0-300 cm scenario slider with Monte Carlo uncertainty. Susceptibility is a relative score, not flood depth or probability; scenario counts are bathtub screening bounds.</sub></p>
+
 ## Overview
 
 This repository presents a coastal flood study for six districts of Bangladesh — **Khulna, Bagerhat, Barisal, Patuakhali, Noakhali and Feni** — that moves in sequence from susceptibility mapping to decision-ready exposure and scenario simulation:
