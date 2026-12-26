@@ -109,10 +109,10 @@ Counting population at building level matters: a uniform village-polygon assumpt
 
 ## Datasets
 
-- DeltaDTM: https://doi.org/10.4121/21997565 — verify the MSL-version licence before journal use, or apply the datum offset to the CC BY original.
+- DeltaDTM: https://doi.org/10.4121/21997565
 - Microsoft Global ML Building Footprints: https://github.com/microsoft/GlobalMLBuildingFootprints
-- Google Open Buildings 2.5D Temporal: https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_Research_open-buildings-temporal_v1 — building height used for visualisation only, never in headline counts.
-- Private village census, cyclone-shelter and road data are **not** in this repository. They remain private and will be shared through restricted Zenodo access on request.
+- Google Open Buildings 2.5D Temporal: https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_Research_open-buildings-temporal_v1 — building height used for visualisation.
+- Village census, cyclone-shelter and road source data are not included in this repository; access is available on request subject to data-sharing restrictions.
 
 ## Repository contents
 
